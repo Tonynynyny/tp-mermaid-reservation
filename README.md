@@ -1,9 +1,7 @@
 # Bibi Séjours — Documentation de réservation
-
-Auteur : Brice LABEJOF.
-
-Objectif et limites : à compléter à partir du sujet.
-
+Auteur : Ait Ouaret Anthony
+## But du dépôt
+Documenter la réservation du site fictif Bibi Séjours avec des diagrammes Mermaid pour savoir quand une réservation est confirmée et quels cas tester.
 ## Navigation
 
 - [Parcours](docs/01-parcours.md)
@@ -13,11 +11,13 @@ Objectif et limites : à compléter à partir du sujet.
 - [Vérifications et revue](docs/05-verification.md)
 
 ## Environnement de rendu
-
-Outil et version si accessible : à compléter.
-
-Plateforme cible et date de vérification : à compléter après vérification réelle.
-
+- VS Code (aperçu Markdown intégré), version : 1.151.0
+- GitHub, rendu vérifié le : 16/12/2026
+## Limites du modèle
+- Données fictives, règles R01 à R10 du sujet uniquement.
+- Montant en centimes d'euro, fourni par le système.
+- Paiement à réponse immédiate : pas de réponse tardive, de panne ni de remboursement.
+- L'expiration (15 min) est simulée.
+- Les diagrammes ne prouvent pas l'absence de double réservation dans une vraie base.
 ## État du travail
-
-Les diagrammes sont à construire. Les scénarios seront des spécifications de tests, non des résultats de tests exécutés.
+Les quatre diagrammes sont faits. Les scénarios sont des préparations de tests, pas des tests exécutés.
