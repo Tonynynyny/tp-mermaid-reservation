@@ -1,0 +1,1 @@
+# Échanges entre composants
