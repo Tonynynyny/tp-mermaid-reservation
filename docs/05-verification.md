@@ -106,7 +106,7 @@ reste `CONFIRMEE` | États, classes |
 | R09 | Classes (multiplicités), correction C | Lecture des multiplicités |
 | R10 | Séquence (5 participants) | T12 |
 ## Revue
-Relecteur : auto-revue (pas de binôme disponible).
+Relecteur : auto-revue.
 | Élément | Contenu |
 | --- | --- |
 | Emplacement | `03-etats.md`, état `REFUSEE` |
@@ -114,7 +114,7 @@ Relecteur : auto-revue (pas de binôme disponible).
 | Raison | R04 : un seul paiement par réservation. R05 : réessayer demande une nouvelle
 réservation. |
 | Proposition | Ajouter `REFUSEE --> EN_ATTENTE`. |
-| Décision | Non retenue, car contraire à R04, R05 et R08. Le scénario T10 a été ajouté.
+| Décision | Non retenue car contraire à R04, R05 et R08. Le scénario T10 a été ajouté.
 |
 | Nouvelle vérification | Aucun état final n'a de flèche sortante. |
 ## Aides utilisées
